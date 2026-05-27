@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --cursor-x: 50vw;
+  --cursor-y: 50vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #070506;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at var(--cursor-x) var(--cursor-y), rgba(216, 187, 128, 0.08), transparent 22rem),
+    radial-gradient(circle at 78% 12%, rgba(113, 28, 49, 0.26), transparent 28rem),
+    #070506;
+  color: #f3ead8;
+  font-family: "Manrope", "Avenir Next", ui-sans-serif, system-ui, sans-serif;
+}
+
+body::before {
+  pointer-events: none;
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: rgba(216, 187, 128, 0.28);
+  color: #fff7e7;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  outline-color: rgba(216, 187, 128, 0.72);
+}
+
+.container-luxe {
+  width: min(1180px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.hairline {
+  border-color: rgba(216, 187, 128, 0.18);
+}
+
+.glass-panel {
+  border: 1px solid rgba(216, 187, 128, 0.16);
+  background: linear-gradient(145deg, rgba(255, 247, 231, 0.065), rgba(113, 28, 49, 0.08));
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.lyric-italic {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  letter-spacing: 0.015em;
+}
+
+.magnetic-button {
+  transform: translateZ(0);
+  transition: transform 220ms ease, border-color 220ms ease, background 220ms ease;
+}
+
+.magnetic-button:hover {
+  transform: translateY(-2px) scale(1.015);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

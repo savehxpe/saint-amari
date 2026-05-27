@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SAINT AMARI - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Montserrat:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#131313",
+                      "surface-dim": "#131313",
+                      "secondary-container": "#524835",
+                      "on-surface-variant": "#dac1bf",
+                      "on-background": "#e5e2e1",
+                      "secondary": "#d3c5ad",
+                      "on-primary-fixed": "#3d0506",
+                      "surface-variant": "#353534",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-tertiary-container": "#ae8084",
+                      "secondary-fixed": "#f0e0c8",
+                      "primary-fixed-dim": "#ffb3ad",
+                      "on-primary-container": "#cc726d",
+                      "on-primary": "#5a1a19",
+                      "surface-container-high": "#2a2a2a",
+                      "on-secondary": "#382f1e",
+                      "error-container": "#93000a",
+                      "surface-tint": "#ffb3ad",
+                      "on-tertiary-fixed": "#301216",
+                      "on-primary-fixed-variant": "#77302d",
+                      "tertiary-fixed": "#ffdadc",
+                      "on-tertiary-fixed-variant": "#623c40",
+                      "surface-container": "#201f1f",
+                      "on-error": "#690005",
+                      "on-error-container": "#ffdad6",
+                      "surface-container-highest": "#353534",
+                      "primary": "#ffb3ad",
+                      "on-tertiary": "#48272a",
+                      "tertiary-fixed-dim": "#eeb9bd",
+                      "inverse-on-surface": "#313030",
+                      "surface-container-low": "#1c1b1b",
+                      "primary-container": "#4a0e0e",
+                      "primary-fixed": "#ffdad7",
+                      "on-secondary-fixed-variant": "#4f4533",
+                      "tertiary": "#eeb9bd",
+                      "secondary-fixed-dim": "#d3c5ad",
+                      "tertiary-container": "#3b1b1f",
+                      "on-secondary-container": "#c5b79f",
+                      "on-secondary-fixed": "#221b0b",
+                      "error": "#ffb4ab",
+                      "outline-variant": "#544341",
+                      "on-surface": "#e5e2e1",
+                      "surface": "#131313",
+                      "inverse-surface": "#e5e2e1",
+                      "inverse-primary": "#954742",
+                      "surface-bright": "#3a3939",
+                      "outline": "#a28c8a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "section-gap": "120px",
+                      "margin-desktop": "64px"
+              },
+              "fontFamily": {
+                      "lyric-accent": [
+                              "Libre Caslon Text"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "label-sm": [
+                              "Montserrat"
+                      ],
+                      "body-md": [
+                              "Montserrat"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "body-lg": [
+                              "Montserrat"
+                      ]
+              },
+              "fontSize": {
+                      "lyric-accent": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Cinematic Grain Overlay */
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.04;
+            background: url('data:image/svg+xml;utf8,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)"/%3E%3C/svg%3E');
+        }
+
+        /* Custom Cursor */
+        body {
+            cursor: none;
+        }
+        .cursor-halo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 40px;
+            height: 40px;
+            border: 1px solid rgba(211, 197, 173, 0.5); /* secondary color with opacity */
+            border-radius: 50%;
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            z-index: 10000;
+            transition: width 0.3s, height 0.3s, background-color 0.3s;
+            mix-blend-mode: difference;
+        }
+        .cursor-dot {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 8px;
+            height: 8px;
+            background-color: #d3c5ad; /* secondary color */
+            border-radius: 50%;
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            z-index: 10001;
+            transition: transform 0.1s;
+        }
+        
+        /* Interactive elements hover effect for cursor */
+        a:hover ~ .cursor-halo, button:hover ~ .cursor-halo, .interactive:hover ~ .cursor-halo {
+            width: 60px;
+            height: 60px;
+            background-color: rgba(211, 197, 173, 0.1);
+        }
+
+        /* Button Glow */
+        .btn-glow {
+            position: relative;
+        }
+        .btn-glow::after {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: radial-gradient(circle, rgba(74, 14, 14, 0.5) 0%, transparent 70%); /* primary-container glow */
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            border-radius: inherit;
+        }
+        .btn-glow:hover::after {
+            opacity: 1;
+        }
+
+        /* Animations */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-up {
+            animation: fadeUp 1.2s ease-out forwards;
+        }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-500 { animation-delay: 500ms; }
+        .delay-700 { animation-delay: 700ms; }
+
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body-md overflow-x-hidden antialiased selection:bg-primary-container selection:text-secondary">
+<!-- Noise Overlay -->
+<div class="noise-overlay"></div>
+<!-- Custom Cursor Elements -->
+<div class="cursor-halo" id="cursorHalo"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background/20 backdrop-blur-xl dark:bg-background/20 border-b border-secondary/10 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 transition-all duration-300" id="mainNav">
+<div class="flex items-center gap-8">
+<a class="font-display-lg text-headline-md text-secondary tracking-widest uppercase hover:opacity-70 transition-all ease-in-out duration-300" href="#">SAINT AMARI</a>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<!-- Navigation Links -->
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-500 interactive uppercase tracking-widest" href="#">Discography</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-500 interactive uppercase tracking-widest" href="#">Film</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-500 interactive uppercase tracking-widest" href="#">Live</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-500 interactive uppercase tracking-widest" href="#">Archives</a>
+</div>
+<div class="flex items-center gap-6">
+<!-- Trailing Action -->
+<a class="hidden md:block font-label-sm text-label-sm text-secondary border-b border-secondary/30 pb-1 hover:border-secondary transition-all duration-300 interactive uppercase tracking-widest" href="#">Mailing List</a>
+<!-- Trailing Icons -->
+<button aria-label="shopping_bag" class="text-secondary hover:opacity-70 transition-all ease-in-out duration-300 interactive">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<!-- Mobile Menu Toggle -->
+<button aria-label="Menu" class="md:hidden text-secondary hover:opacity-70 transition-all ease-in-out duration-300 interactive">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Hero Section -->
+<main class="relative min-h-screen w-full flex items-center justify-center overflow-hidden pt-24 pb-20">
+<!-- Background Editorial Image with Overlay -->
+<div class="absolute inset-0 z-0">
+<img alt="A cinematic portrait of an artist in a dimly lit, luxurious room with velvet textures, warm candlelight, and deep shadows, conveying a sense of intimate melancholy and elegance." class="w-full h-full object-cover object-center opacity-40 scale-105 transition-transform duration-[10s] hover:scale-100" src="https://lh3.googleusercontent.com/aida/ADBb0uiOUXXFvwSZis8saLV5gs5-ZEQQaYyw4KFYYUZXAy-A7zpPceB8ugIi5eHtPc9IdeHIUJj_yoyWCPICBM1q59A9vUpp6rqS7QJbkRoofqj65u5PH09QYho52J5R4dWU62Pd80l0rEBN6INYcrXYilqYR8krYTvrqAG-He6Z__sMlfhH9iVIcPfQE35iNuRdiBiy1tO_ILSN6880ZHvl-Ply6-Woirtil4vqe40Yd8u70qPX0fBIUtgDmaE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background/90 via-transparent to-background/90"></div>
+<!-- Radial gradient for center focus -->
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,#131313_100%)] opacity-80"></div>
+</div>
+<!-- Placeholder for React Three Fiber Scene (Glass Heart) -->
+<div class="absolute inset-0 z-10 flex items-center justify-center pointer-events-none opacity-50">
+<!-- In a real implementation, this would be a canvas element mounted by React -->
+<div class="w-96 h-96 rounded-full border border-secondary/10 flex items-center justify-center relative animate-[spin_30s_linear_infinite]" style="box-shadow: inset 0 0 50px rgba(74, 14, 14, 0.2);">
+<div class="absolute inset-0 rounded-full border border-secondary/5 scale-110 animate-[spin_40s_linear_infinite_reverse]"></div>
+<!-- Decorative abstract representation of the heart -->
+<div class="w-32 h-32 rotate-45 bg-gradient-to-br from-primary-container/40 to-transparent blur-2xl rounded-sm"></div>
+</div>
+</div>
+<!-- Content Canvas -->
+<div class="relative z-20 container mx-auto px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center mt-12 md:mt-0">
+<div class="mb-6 animate-fade-up">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-[0.3em] opacity-80">Introducing</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-secondary mb-6 animate-fade-up delay-300">
+                SAINT AMARI
+            </h1>
+<p class="font-lyric-accent text-lyric-accent text-on-surface-variant max-w-2xl mx-auto mb-12 animate-fade-up delay-500 italic opacity-90">
+                "Songs for the ones who still feel everything."
+            </p>
+<div class="flex flex-col sm:flex-row items-center gap-6 animate-fade-up delay-700">
+<a class="btn-glow interactive px-8 py-4 bg-primary-container/80 backdrop-blur-md text-secondary border border-secondary/20 rounded-sm font-label-sm text-label-sm uppercase tracking-widest hover:bg-primary-container transition-all duration-300 shadow-[0_0_20px_rgba(74,14,14,0.3)]" href="#">
+                    Listen
+                </a>
+<a class="interactive px-8 py-4 bg-transparent text-secondary border border-secondary/30 rounded-sm font-label-sm text-label-sm uppercase tracking-widest hover:border-secondary hover:bg-secondary/5 transition-all duration-300" href="#">
+                    Enter Listening Room
+                </a>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 animate-fade-up opacity-60" style="animation-delay: 1s;">
+<span class="font-label-sm text-[10px] text-secondary uppercase tracking-widest">Scroll</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-secondary to-transparent"></div>
+</div>
+<!-- Floating Lyric Fragment (Simulated Scroll Interaction) -->
+<div class="absolute top-1/4 -left-12 md:left-12 rotate-[-90deg] origin-left opacity-30 pointer-events-none hidden md:block">
+<p class="font-lyric-accent text-body-lg text-secondary italic tracking-wider whitespace-nowrap">
+                    Vulnerability is my luxury
+                </p>
+</div>
+<div class="absolute bottom-1/4 -right-12 md:right-12 rotate-[90deg] origin-right opacity-30 pointer-events-none hidden md:block">
+<p class="font-lyric-accent text-body-lg text-secondary italic tracking-wider whitespace-nowrap">
+                    Echoes in the velvet room
+                </p>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface-container/30 backdrop-blur-2xl dark:bg-surface-container/30 border-t border-secondary/10 shadow-2xl flex justify-around items-center px-4 py-3">
+<a class="text-primary flex flex-col items-center justify-center p-2 transition-transform duration-300 scale-95 interactive" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+<span class="font-label-sm text-[10px] tracking-wider uppercase">Play</span>
+</a>
+<a class="text-on-surface-variant flex flex-col items-center justify-center p-2 hover:text-secondary transition-colors duration-500 interactive" href="#">
+<span class="material-symbols-outlined mb-1">queue_music</span>
+<span class="font-label-sm text-[10px] tracking-wider uppercase">Queue</span>
+</a>
+<a class="text-on-surface-variant flex flex-col items-center justify-center p-2 hover:text-secondary transition-colors duration-500 interactive" href="#">
+<span class="material-symbols-outlined mb-1">volume_up</span>
+<span class="font-label-sm text-[10px] tracking-wider uppercase">Volume</span>
+</a>
+<a class="text-on-surface-variant flex flex-col items-center justify-center p-2 hover:text-secondary transition-colors duration-500 interactive" href="#">
+<span class="material-symbols-outlined mb-1">brand_awareness</span>
+<span class="font-label-sm text-[10px] tracking-wider uppercase">Mute</span>
+</a>
+</nav>
+<script>
+        // Custom Cursor Logic
+        const cursorDot = document.getElementById('cursorDot');
+        const cursorHalo = document.getElementById('cursorHalo');
+
+        document.addEventListener('mousemove', (e) => {
+            const posX = e.clientX;
+            const posY = e.clientY;
+
+            // Dot follows exactly
+            cursorDot.style.left = `${posX}px`;
+            cursorDot.style.top = `${posY}px`;
+
+            // Halo follows with slight delay for smooth effect
+            cursorHalo.animate({
+                left: `${posX}px`,
+                top: `${posY}px`
+            }, { duration: 500, fill: "forwards" });
+        });
+
+        // Top Nav Scroll Effect
+        const nav = document.getElementById('mainNav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-background/80');
+                nav.classList.remove('bg-background/20');
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.add('bg-background/20');
+                nav.classList.remove('bg-background/80');
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>
